@@ -1,0 +1,10 @@
+Site de teste do Em Conta (dados fictícios).
+
+Repositório de publicação: contém só a página gerada, o manifesto, os ícones
+em texto (site_assets.json) e o montador do build.
+
+  node build.mjs   -> pasta public/
+
+Sem código do app, sem chaves, sem dados de ninguém. A página real está em
+pagina.gz.b64 (HTML comprimido) porque a API do GitHub trunca arquivos grandes
+enviados um a um, e PNG não sobe pela API.
